@@ -62,8 +62,6 @@ I also enjoy working with researchers in other disciplines and providing mathema
 
 - <small> December 7-8, 2026, SLMath, Berkeley, CA </small>
 
-- <small> November 3-6, 2026, MSU, MI </small>
-
 
 
 <small><em>Feature image: [Sunset outside the SFU Math department](https://weiran-sun.github.io/assets/images/Math-Sunset.png)</em></small>  
