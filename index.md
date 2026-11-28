@@ -19,6 +19,9 @@ I also enjoy working with researchers in other disciplines and providing mathema
 
   <small> S. Lei*, J. Liang, W. Sun and M. Tang, submitted, 2026
 
+  AI Declaration: AI tools (ChatGPT 5.6 Sol and GPT-6) were used to proofread the language and mathematical arguments. During this process, AI flagged a gap in the boundary layer analysis, which was subsequently addressed by the authors. AI was not involved in generating any part of the mathematical analysis or
+simulations. 
+
 - Congratulations to Rodrigo on being one of the three recipients of the Department of Mathematics Award for Research Excellence!
 
 - <I> Just accepted (Sep 2026) </I>:
