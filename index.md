@@ -14,9 +14,14 @@ I also enjoy working with researchers in other disciplines and providing mathema
 
 ### News
 
+- <I> Just submitted (Nov 2026) </I>:
+  <small> [The interface scattering law for run-and-tumble kinetic models](https://arxiv.org/abs/2611.07409) </small>
+
+  <small> S. Lei*, J. Liang, W. Sun and M. Tang, submitted, 2026
+
 - Congratulations to Rodrigo on being one of the three recipients of the Department of Mathematics Award for Research Excellence!
 
-- <I> Just accepte (Sep 2026) </I>:
+- <I> Just accepted (Sep 2026) </I>:
   
   <small> [Crossover from ballistic transport to normal diffusion: a kinetic view](https://arxiv.org/abs/2501.02240) </small>
   
