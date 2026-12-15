@@ -47,14 +47,6 @@ simulations.
 
   <small> N. Nigam, K. Patil* and W. Sun, accepted, SISC, 2026 </small>
 
-- <i> **Our PDE Formalization Page Is Now Live!**
-
-  <small> Check out the "Formalization" tab for details. We closely follow the textbook
-
-   Partial Differential Equations: A First Course, R. Choksi, AMS, 2022. <small>
-   
-   The Github page is at: <https://github.com/weiran-sun/pde>
-
 - <i> **LEAN Finder**
 
   <small> Check out [LEAN Finder](https://huggingface.co/spaces/delta-lab-ai/Lean-Finder), our search engine for semantic search for Mathlib that understands user intents. <small>
