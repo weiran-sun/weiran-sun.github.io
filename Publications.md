@@ -11,7 +11,7 @@ My papers and preprints can be found on [arXiv](https://arxiv.org/search/?query=
 
 ### List of publications
 <small><em>Student or postdoctoral co-authors are indicated by an asterisk.</em></small>
-1. <small>Finite-time singularities in the non-cutoff Boltzmann equation with very hard potentials, J. Chen, M. P. Gualdani, S. Ji, W. Sun, J. Yang, 	arXiv:2612.22151, 2026 </small>
+1. <small>Finite-time singularities in the non-cutoff Boltzmann equation with very hard potentials, J. Chen, M. P. Gualdani, S. Ji, W. Sun, J. Yang, 	arXiv:2612.22151, 2026. </small>
 
 1. <small>The interface scattering law for run-and-tumble kinetic models, S. Lei, J. Liang, W. Sun and M. Tang, submitted, 2026. </small>
 
