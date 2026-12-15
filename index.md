@@ -14,6 +14,17 @@ I also enjoy working with researchers in other disciplines and providing mathema
 
 ### News
 
+- <I> New preprint (Dec 2026) </I>:
+  <small> [Finite-time singularities in the non-cutoff Boltzmann equation with very hard potentials](https://arxiv.org/abs/2612.22151)</small>
+
+  <small> J. Chen, M. P. Gualdani, S. Ji, W. Sun, J. Yang, 2026
+
+  AI Declaration: No AI was used to generate mathematical ideas or proofs for this manuscript.
+The authors developed the entire mathematical framework, ideas, and wrote the manuscript. After the
+completion of the entire manuscript, they used ChatGPT Astra 6.2 and Sol 6.2 to polish the language and
+proofread the manuscript. Some mistakes and ambiguities identified by AI were addressed independently by
+the authors. The authors reviewed feedback from these tools and made revisions where appropriate.
+
 - <I> Just submitted (Nov 2026) </I>:
   <small> [The interface scattering law for run-and-tumble kinetic models](https://arxiv.org/abs/2611.07409) </small>
 
