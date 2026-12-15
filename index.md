@@ -66,8 +66,6 @@ simulations.
 
 ### Upcoming trips
 
-- <small> December 7-8, 2026, SLMath, Berkeley, CA </small>
-
 
 
 <small><em>Feature image: [Sunset outside the SFU Math department](https://weiran-sun.github.io/assets/images/Math-Sunset.png)</em></small>  
