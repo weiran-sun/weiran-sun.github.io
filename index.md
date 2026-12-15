@@ -15,23 +15,25 @@ I also enjoy working with researchers in other disciplines and providing mathema
 ### News
 
 - <I> New preprint (Dec 2026) </I>:
+  
   <small> [Finite-time singularities in the non-cutoff Boltzmann equation with very hard potentials](https://arxiv.org/abs/2612.22151)</small>
 
   <small> J. Chen, M. P. Gualdani, S. Ji, W. Sun, J. Yang, 2026
 
-  AI Declaration: No AI was used to generate mathematical ideas or proofs for this manuscript.
+  <small> AI Declaration: No AI was used to generate mathematical ideas or proofs for this manuscript.
 The authors developed the entire mathematical framework, ideas, and wrote the manuscript. After the
 completion of the entire manuscript, they used ChatGPT Astra 6.2 and Sol 6.2 to polish the language and
 proofread the manuscript. Some mistakes and ambiguities identified by AI were addressed independently by
-the authors. The authors reviewed feedback from these tools and made revisions where appropriate.
+the authors. The authors reviewed feedback from these tools and made revisions where appropriate. </small>
 
 - <I> Just submitted (Nov 2026) </I>:
+  
   <small> [The interface scattering law for run-and-tumble kinetic models](https://arxiv.org/abs/2611.07409) </small>
 
   <small> S. Lei*, J. Liang, W. Sun and M. Tang, submitted, 2026
 
-  AI Declaration: AI tools (ChatGPT 5.6 Sol and GPT-6) were used to proofread the language and mathematical arguments. During this process, AI flagged a gap in the boundary layer analysis, which was subsequently addressed by the authors. AI was not involved in generating any part of the mathematical analysis or
-simulations. 
+  <small> AI Declaration: AI tools (ChatGPT 5.6 Sol and GPT-6) were used to proofread the language and mathematical arguments. During this process, AI flagged a gap in the boundary layer analysis, which was subsequently addressed by the authors. AI was not involved in generating any part of the mathematical analysis or
+simulations. </small>
 
 - Congratulations to Rodrigo on being one of the three recipients of the Department of Mathematics Award for Research Excellence!
 
