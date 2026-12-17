@@ -14,6 +14,8 @@ I also enjoy working with researchers in other disciplines and providing mathema
 
 ### News
 
+- <I> Congratulations to Yuxuan who has successfully defended her MSc thesis! </I>
+
 - <I> New preprint (Dec 2026) </I>:
   
   <small> [Finite-time singularities in the non-cutoff Boltzmann equation with very hard potentials](https://arxiv.org/abs/2612.22151)</small>
