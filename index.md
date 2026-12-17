@@ -14,7 +14,7 @@ I also enjoy working with researchers in other disciplines and providing mathema
 
 ### News
 
-- <I> Congratulations to Yuxuan who has successfully defended her MSc thesis! </I>
+- <I> Congratulations to Yuxuan on successfully defending her MSc thesis! </I>
 
 - <I> New preprint (Dec 2026) </I>:
   
