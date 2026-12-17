@@ -17,6 +17,8 @@ My papers and preprints can be found on [arXiv](https://arxiv.org/search/?query=
 
 1. <small>Uniqueness for the Homogeneous Landau-Coulomb Equation in $L^{3/2}$, M.P. Gualdani and W. Sun, submitted, 2026. </small>
 
+1. <small>Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries, J. Lu, X. Liu, H. Luo, R. Stehling, L. Liu, W. Sun, Y. Wang, W. Chen, accepted, ICLR, 2026 </small>
+
 1. <small>Crossover from ballistic transport to normal diffusion: a kinetic view, Z. Xue\*, W. Sun, Z. Zhou and M. Tang, Multiscale Model. Simul., accepted, 2026.</small>  
 
 1. <small>The spectrum of the Steklov-Helmholtz operator, N. Nigam, K. Patil\* and W. Sun, SIAM J SCI COMPUT., accepted, 2026. </small>
