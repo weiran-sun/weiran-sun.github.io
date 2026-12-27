@@ -16,11 +16,11 @@ I also enjoy working with researchers in other disciplines and providing mathema
 
 - <I> Congratulations to Yuxuan on successfully defending her MSc thesis! </I>
 
-- <I> New preprint (Dec 2026) </I>:
+- <I> Just Submitted (Dec 2026) </I>:
   
   <small> [Finite-time singularities in the non-cutoff Boltzmann equation with very hard potentials](https://arxiv.org/abs/2612.22151)</small>
 
-  <small> J. Chen, M. P. Gualdani, S. Ji, W. Sun, J. Yang, 2026
+  <small> J. Chen, M. P. Gualdani, S. Ji, W. Sun, J. Yang, submitted, 2026
 
   <small> AI Declaration: No AI was used to generate mathematical ideas or proofs for this manuscript.
 The authors developed the entire mathematical framework, ideas, and wrote the manuscript. After the
