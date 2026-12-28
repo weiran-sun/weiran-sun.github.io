@@ -69,7 +69,7 @@ simulations. </small>
   
 
 ### Upcoming trips
-
+- <i> University of Granada, Spain, June 6-11, 2027 </i>
 - <i> Yonsei University, Seoul, South Korea, Apr 12-16, 2027 </i>
 - <i> University of Minnesota, Mar 24-29, 2027 </i>
 - <i> Michigan State University, Feb 14-20, 2027 </i>
