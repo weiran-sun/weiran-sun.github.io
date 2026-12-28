@@ -70,6 +70,10 @@ simulations. </small>
 
 ### Upcoming trips
 
+- <i> Yonsei University, Seoul, South Korea, Apr 12-16, 2027 </i>
+- <i> University of Minnesota, Mar 24-29, 2027 </i>
+- <i> Michigan State University, Feb 14-20, 2027 </i>
+
 
 
 <small><em>Feature image: [Sunset outside the SFU Math department](https://weiran-sun.github.io/assets/images/Math-Sunset.png)</em></small>  
