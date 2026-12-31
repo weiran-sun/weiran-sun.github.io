@@ -123,7 +123,7 @@ navigation_header:
 - title: Publications
   url: /Publications/
 - title: Formalization
-  url: /pde/
+  url: https://ai-pde.github.io/PDEResLib/api/
 - title: Group
   url: /group/
 - title: CV
