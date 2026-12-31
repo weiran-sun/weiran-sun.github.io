@@ -15,10 +15,8 @@ excerpt: "Research Group"
   - Kshitij Patil, 2024-present (co-supervisor)
 - MSc students
   - Kin Fai Anthony Chan, 2026-present (senior supervisor)
-  - Yuxuan Mao, 2024-present (co-supervisor)
 - Undergraduate research assistant
   - Kevin Wang, Summer 2026-present (co-supervisor)
-  - Rodrigo Stehling, Fall 2025-present (senior supervisor)
   
 
 ### Past supervision
@@ -27,12 +25,14 @@ excerpt: "Research Group"
   - Kunlun Qi, Aug-Dec 2025 (MSRI/SLMath)
   - Hui Huang, 2017-2019 (co-supervisor)
 - MSc students
+  - Yuxuan Mao, 2024-2026 (co-supervisor)
   - Matt Spragge, 2020-2022
   - Javier Almonacid, 2018-2020 (co-supervisor)
   - Anton Iatcenko, 2017-2019 (senior supervisor)
   - Hans Oeri, 2016-2018 (co-supervisor)
   - Xinyi Wang, 2014-2016 (co-supervisor)
 - Undergraduate students (USRA/VPR)
+  - Rodrigo Stehling, Fall 2025- Fall 2026 (senior supervisor)
   - Kin Fai Anthony Chan, Summer 2026
   - Kye Emond (USRA and research assistant), Summer 2024 - Summer 2025
   - Grayson Davis (USRA), Summer 2024
