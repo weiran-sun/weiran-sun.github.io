@@ -32,7 +32,7 @@ excerpt: "Research Group"
   - Hans Oeri, 2016-2018 (co-supervisor)
   - Xinyi Wang, 2014-2016 (co-supervisor)
 - Undergraduate students
-  - Rodrigo Stehling, Fall 2025- Fall 2026 (senior supervisor)
+  - Rodrigo Stehling (USRA and research assistant), Fall 2025- Fall 2026 (senior supervisor)
   - Kin Fai Anthony Chan, Summer 2026
   - Kye Emond (USRA and research assistant), Summer 2024 - Summer 2025
   - Grayson Davis (USRA), Summer 2024
