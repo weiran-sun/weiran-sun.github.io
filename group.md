@@ -31,7 +31,7 @@ excerpt: "Research Group"
   - Anton Iatcenko, 2017-2019 (senior supervisor)
   - Hans Oeri, 2016-2018 (co-supervisor)
   - Xinyi Wang, 2014-2016 (co-supervisor)
-- Undergraduate students (USRA/VPR)
+- Undergraduate students
   - Rodrigo Stehling, Fall 2025- Fall 2026 (senior supervisor)
   - Kin Fai Anthony Chan, Summer 2026
   - Kye Emond (USRA and research assistant), Summer 2024 - Summer 2025
