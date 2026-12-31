@@ -124,6 +124,7 @@ navigation_header:
   url: /Publications/
 - title: Formalization
   url: https://github.com/ai-pde/PDEResLib
+  new_tab: true
 - title: Group
   url: /group/
 - title: CV
